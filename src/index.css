@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+@layer components {
+  .glass {
+    @apply bg-[rgba(255,255,255,0.1)] backdrop-blur-lg border border-[rgba(255,255,255,0.2)] rounded-2xl;
+  }
+
+  .glass-dark {
+    @apply bg-[rgba(0,0,0,0.4)] backdrop-blur-lg border border-[rgba(255,255,255,0.1)] rounded-2xl;
+  }
+
+  .glass-card {
+    @apply bg-[rgba(255,255,255,0.05)] backdrop-blur-md border border-[rgba(255,255,255,0.1)] rounded-xl hover:bg-[rgba(255,255,255,0.1)] transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-yellow-400 text-black font-semibold px-6 py-3 rounded-xl hover:bg-yellow-300 transition-all duration-300;
+  }
+
+  .btn-glass {
+    @apply bg-[rgba(255,255,255,0.1)] text-white font-medium px-6 py-3 rounded-xl border border-[rgba(255,255,255,0.2)] hover:bg-[rgba(255,255,255,0.2)] transition-all duration-300;
+  }
+}
+
+body {
+  @apply bg-black text-white;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
